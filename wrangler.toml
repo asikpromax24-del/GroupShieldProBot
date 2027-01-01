@@ -1,21 +1,12 @@
-name = "groupshield-bot"
+name = "groupshieldprobot"
 main = "src/index.js"
-compatibility_date = "2025-01-01"
+compatibility_date = "2027-01-01"
 
-# Cloudflare D1 Database Binding
-# Create it first with: npx wrangler d1 create groupshield-db
-# Then paste the returned database_id below.
 [[d1_databases]]
 binding = "DB"
 database_name = "groupshield-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "bf5c6a86-beb3-4473-945c-48997e76126a"
 
-# Non-secret variables (can also be set in Cloudflare Dashboard -> Settings -> Variables)
 [vars]
 BOT_NAME = "GroupShield"
 BOT_USERNAME = "@MyGroupShieldBot"
-OWNER_ID = ""
-
-# Set secrets securely using Wrangler CLI or Cloudflare Dashboard -> Settings -> Variables and Secrets:
-#   npx wrangler secret put BOT_TOKEN
-#   npx wrangler secret put WEBHOOK_SECRET
